@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python -c ' *)",
+      "Bash(timeout 3 python -m pinkcode)",
+      "Bash(mkdir -p ~/.pinkcode)",
+      "Bash(cp \"/c/Users/Pinkgoo/Desktop/Pink Code/config.example.yaml\" ~/.pinkcode/config.yaml)"
+    ]
+  }
+}

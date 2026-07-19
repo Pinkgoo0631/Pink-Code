@@ -1,0 +1,173 @@
+Screen {
+    background: #1a1a1a;
+    color: #eeeeee;
+}
+
+#title-bar {
+    dock: top;
+    width: 100%;
+    height: 3;
+    padding: 0 1;
+}
+
+#provider-select {
+    width: 100%;
+    height: 1fr;
+    padding: 1 3;
+    align: center top;
+}
+
+#select-label {
+    width: 100%;
+    height: 2;
+    color: #ff6b9d;
+    text-style: bold;
+    text-align: center;
+}
+
+#provider-list {
+    width: 70%;
+    max-width: 80;
+    height: auto;
+    max-height: 14;
+    border: solid #303030;
+    background: #1a1a1a;
+}
+
+#provider-list > .option-list--option-highlighted {
+    background: #ff6b9d 25%;
+    color: #eeeeee;
+}
+
+#chat-container {
+    height: 1fr;
+    min-height: 10;
+    padding: 0 1;
+    scrollbar-color: #ff6b9d;
+    scrollbar-size-vertical: 1;
+}
+
+.message {
+    width: 100%;
+    height: auto;
+    padding: 0 2;
+    margin: 0;
+}
+
+.user-msg {
+    color: #eeeeee;
+    background: #262626;
+    border-left: thick #ff6b9d;
+    margin: 1 2 0 2;
+    padding: 0 1;
+}
+
+.assistant-row {
+    width: 100%;
+    height: auto;
+    margin: 1 2 0 2;
+}
+
+.assistant-glyph {
+    width: 2;
+    height: 1;
+    color: #ff6b9d;
+    text-style: bold;
+}
+
+.response-msg {
+    width: 1fr;
+    color: #eeeeee;
+    padding: 0;
+}
+
+.response-msg MarkdownBlock {
+    margin: 0;
+}
+
+.spinner-msg {
+    width: 100%;
+    height: 1;
+    padding: 0 2;
+    color: #8a8a8a;
+}
+
+.thinking-msg,
+.system-msg {
+    width: 100%;
+    height: auto;
+    padding: 0 2;
+    color: #8a8a8a;
+    text-style: italic;
+}
+
+.error-msg {
+    color: #ff5f57;
+}
+
+.separator {
+    display: none;
+}
+
+.welcome {
+    margin-top: 1;
+}
+
+#input-container {
+    dock: bottom;
+    width: 100%;
+    height: auto;
+    max-height: 14;
+    padding: 0 1;
+    border-top: solid #303030;
+}
+
+#prompt-row {
+    width: 100%;
+    height: auto;
+    min-height: 1;
+}
+
+#prompt-glyph {
+    width: 2;
+    height: 1;
+    color: #ff6b9d;
+    text-style: bold;
+}
+
+#message-input {
+    width: 1fr;
+    height: auto;
+    min-height: 1;
+    max-height: 8;
+    padding: 0;
+    border: none;
+    background: #1a1a1a;
+    color: #eeeeee;
+}
+
+#message-input:focus {
+    border: none;
+}
+
+#message-input:disabled {
+    color: #8a8a8a;
+}
+
+#status-bar {
+    width: 100%;
+    height: 1;
+    color: #8a8a8a;
+}
+
+#shortcut-label {
+    width: 1fr;
+    height: 1;
+}
+
+#model-label {
+    width: auto;
+    height: 1;
+    padding: 0 1;
+    text-align: right;
+}
